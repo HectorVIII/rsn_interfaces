@@ -5,8 +5,11 @@ float32 timeout_sec       # 0 => use node default
 ---
 # Result
 bool success
-string reason             # "released" | "canceled" | "perception_failed" |
-                          # "grasp_failed" | "deliver_timeout" | "aborted"
+string reason             # "released" | "canceled" | "aborted" (episode safety timeout) |
+                          # "detect_pose_failed" | "perception_failed" | "grasp_failed" |
+                          # "empty_grasp" | "hand_not_found" | "deliver_failed" |
+                          # "release_timeout" | "release_sensor_error" | "release_failed" |
+                          # "retreat_failed"  (rsn/bt/handover.py, 2026-11-27)
 ---
 # Feedback
 string phase              # "perceive" | "pickup" | "deliver" | "retreat"
