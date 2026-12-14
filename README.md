@@ -2,7 +2,7 @@
 
 ROS 2 (Humble) messages and actions for the robotic scrub nurse (RSN) on the
 xArm7. They are used by the `rsn` package
-(repository RSN_xArm7_ACT), which also describes the whole system and
+([MA_Huitao_Sun_RSN_xArm7_ACT](https://github.com/SPARC-FAU/MA_Huitao_Sun_RSN_xArm7_ACT)), which also describes the whole system and
 how to build the workspace.
 
 ## Messages
